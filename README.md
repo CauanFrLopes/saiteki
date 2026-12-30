@@ -2,7 +2,7 @@
 
 Limpeza e otimização do Windows 11, em português. Cada ajuste mostra o que muda, o que esperar, o que você perde e como desfazer.
 
-> A primeira versão pública ainda não saiu. Quando sair, ela aparece em [Versões](https://github.com/CauanFrLopes/saiteki/releases).
+**[Baixar o Saiteki](https://github.com/CauanFrLopes/saiteki/releases/latest/download/Saiteki.zip)** para Windows 11. Extraia o .zip e abra o Saiteki.exe. As novidades de cada versão ficam em [Versões](https://github.com/CauanFrLopes/saiteki/releases).
 
 ![Tela de ajustes de desempenho, com o impacto de cada um](imagens/desempenho.png)
 
@@ -11,6 +11,7 @@ Limpeza e otimização do Windows 11, em português. Cada ajuste mostra o que mu
 - **Ajustes** de desempenho, privacidade, aparência e sistema, com o valor anterior guardado para desfazer.
 - **Limpeza** de temporários e caches, com análise antes. Nada vem marcado.
 - **Medição** de FPS, 1% low e latência, para comparar antes e depois de um ajuste.
+- **Temperatura** da placa de vídeo e dos SSDs, sem instalar driver.
 - **Diagnóstico** de memória, driver de vídeo, Resizable BAR e latência dos drivers.
 - **Anti-cheat**: mostra o que os jogos online pedem do Windows e da BIOS.
 
